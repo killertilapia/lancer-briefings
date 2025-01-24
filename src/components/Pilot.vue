@@ -16,7 +16,7 @@
 			<div class="mech-loadout">
 				<div class="name">
 					<h1>{{ pilot.corpro }} // {{ pilot.frame }}</h1>
-					<h2>{{ pilot.mech }}</h2>
+					<h2>{{ pilot.mechtag }} {{ pilot.mech }}</h2>
 				</div>
 			</div>
 			<img :src="mechPortrait" class="mech-portrait" />

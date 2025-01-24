@@ -1,7 +1,7 @@
 <template>
   <header class="clipped-x-large-forward">
     <div class="title clipped-x-large-forward">
-      <img class="logo" src="/icons/company-icon.svg" />
+      <img class="logo" src="/icons/banshee-icon.svg" />
       <div class="title-container">
         <div class="title-row" id="title-first-line">
           <span id="title-header">{{ header.headerTitle }}</span>
@@ -16,11 +16,11 @@
     
     
     <div class="rhombus">&nbsp;</div>
-    <video autoplay muted loop width="90px" height="90px">
+    <video autoplay muted loop width="90px" height="90px" @click="planetModal" class="planet-gif">
       <source src="/ice_planet.webm" type="video/webm" />
     </video>
     
-    <div class="location-info" @click="planetModal">
+    <div class="location-info" >
       <div class="location-row" id="planet-year">
         <div id="planet">
           <h4>Deployment Info</h4>
@@ -82,7 +82,7 @@ export default {
 </script>
 
 <style lang="scss" scoped>
-  .location-info:hover{
+  .planet-gif:hover{
     cursor: pointer;
     background-color: rgba(255, 255, 255, 0.3);
   }

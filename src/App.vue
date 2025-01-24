@@ -89,82 +89,47 @@ export default {
 
   data() {
     return {
-      "mission_slug": "005",
-      "current_md": "005",
-      "events": "005",
+      "mission_slug": "001",
+      "current_md": "001",
+      "events": "001",
       "missions": [      
         {
-          "slug": "005",
-          "name": "Siege of Geth",
-          "status": "partial-success"
-        },         
-        {
-          "slug": "004",
-          "name": "City of Geth",
-          "status": "partial-success"
-        }, 
-        {
-          "slug": "003",
-          "name": "The Land Train Leg 2",
-          "status": "success"
-        },         
-        {
-          "slug": "002",
-          "name": "The Land Train Leg 1",
-          "status": "success"
-        },
-        {
           "slug": "001",
-          "name": "Dust bowl",
-          "status": "success"
+          "name": "Scenario #65888",
+          "status": "start"
         },
 
       ],
       "pilots": [
         {
-          "callsign": "Hades",
+          "callsign": "Daybreak",
+          "alias": "Kael Torvex",
+          "code": "98ca9616-c990-48ed-892f-e5468de724c4///RHO-EPSILON-IZ4-STATION//a98c3e28-ad4a-4f89-bcd9-501464e960da",
+          "corpro": "GENERAL MASSIVE SYSTEMS",
+          "frame": "EVEREST",
+          "mech": "Amethyst_Titan",
+          "mechtag": "BN-100"
+        },        
+        {
+          "callsign": "H",
           "alias": "Albus Stroheim",
           "code": "98ca9616-bd0f-41c2-b667-cc75f3a59a96///RHO-EPSILON-IZ4-STATION//377308ad-ba23-410b-ae37-68a1fb5f8db4",
-          "corpro": "HARRISON ARMORY",
-          "frame": "ISKANDER",
-          "mech": "IG-024 Schwarzer"
-        },
-        {
-          "callsign": "Hummingbird",
-          "alias": "Paco Carvallo",
-          "code": "98ca9616-c990-48ed-892f-e5468de724c4///RHO-EPSILON-IZ4-STATION//a98c3e28-ad4a-4f89-bcd9-501464e960da",
-          "corpro": "IPS-N",
-          "frame": "RALEIGH",
-          "mech": "El Mariachi"
-        },
-        {
-          "callsign": "Astra",
-          "alias": "Cache Strickland",
-          "code": "5fc08e1dea141d12b35bb11610d08aa4bd401238",
-          // original_code: "4be26ce9-923b-6969-b6c9-76437d4be455///HOR-US-IZ4-DEEZNUTS//056940c6-8d55-4190-8e85-57caa043cb1a"
-          "corpro": "HORUS",
-          "frame": "BALOR",
-          "mech": "Divorced From Reason"
-        },
-        {
-          "callsign": "Lovecraft",
-          "alias": "Seiji Howard",
-          "code": "98ca9616-044e-4f87-b89b-aae4eb3387ec///RHO-EPSILON-IZ4-STATION//6f572259-6946-41bf-931a-e0543709e892",
-          "corpro": "HARRISON ARMORY",
-          "frame": "BARBAROSSA",
-          "mech": "Kyodai"
-        },
+          "corpro": "GENERAL MASSIVE SYSTEMS",
+          "frame": "Everest",
+          "mech": "Grendel",
+          "mechtag": "BN-017"
+        },     
       ],
       "header": {
-        "planet": "Izlude-4",
-        "year": "5016u",
-        "system": "Cancri",
-        "gate": "Moldoveanu",
-        "ring": "Carpathian Line",
-        "headerTitle": "Baxter",
-        "headerSubtitle": "Trading Company",
-        "subheaderTitle": "Security Response Unit",
-        "subheaderSubtitle": "Delta-Echo-Echo-Zulu",
+        "planet": "Carduelis-V",
+        "year": "5025u",
+        "system": "Linnaeus",
+        "gate": "Cerro Gordo",
+        "ring": "Sierra Madre",
+        "headerTitle": " Beshie's",
+        "headerSubtitle": "Banshees",
+        "subheaderTitle": "Union Lance Element",
+        "subheaderSubtitle": "Bravo-Bravo-Two-Four",
       },
       "options":{
         "eventsMarkdownPerMission": true

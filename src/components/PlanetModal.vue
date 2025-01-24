@@ -41,7 +41,7 @@ export default {
 	},
 	computed: {
 		portrait() {
-			return `/pilots/kal.png`
+			return `/planet/planet-c5.png`
 		},
 	},
 	created() {		
