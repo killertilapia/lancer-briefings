@@ -104,21 +104,30 @@ export default {
         {
           "callsign": "Daybreak",
           "alias": "Kael Torvex",
-          "code": "98ca9616-c990-48ed-892f-e5468de724c4///RHO-EPSILON-IZ4-STATION//a98c3e28-ad4a-4f89-bcd9-501464e960da",
+          "code": "98ca9616-c990-48ed-892f-e5468de724c4///RHO-EPSILON-IZ4BN//a98c3e28-ad4a-4f89-bcd9-501464e960da",
           "corpro": "GENERAL MASSIVE SYSTEMS",
           "frame": "EVEREST",
           "mech": "Amethyst_Titan",
-          "mechtag": "BN-100"
+          "mechtag": "BS-010"
         },        
         {
           "callsign": "H",
           "alias": "Albus Stroheim",
-          "code": "98ca9616-bd0f-41c2-b667-cc75f3a59a96///RHO-EPSILON-IZ4-STATION//377308ad-ba23-410b-ae37-68a1fb5f8db4",
+          "code": "98ca9616-bd0f-41c2-b667-cc75f3a59a96///RHO-EPSILON-IZ4BN//377308ad-ba23-410b-ae37-68a1fb5f8db4",
           "corpro": "GENERAL MASSIVE SYSTEMS",
           "frame": "Everest",
           "mech": "Grendel",
-          "mechtag": "BN-017"
+          "mechtag": "BS-017"
         },     
+        {
+          "callsign": "KalBU",
+          "alias": "Ronald dela Corsa",
+          "code": "98ca9616-0fa2-46df-b2d2-88e1cdb001e0///RHO-EPSILON-IZ4BN//29f08c05-0465-494c-a47f-b5c1f040584d",
+          "corpro": "GENERAL MASSIVE SYSTEMS",
+          "frame": "Everest",
+          "mech": "Great_Catastrophe",
+          "mechtag": "BS-018"
+        },
       ],
       "header": {
         "planet": "Carduelis-V",
@@ -129,7 +138,7 @@ export default {
         "headerTitle": " Beshie's",
         "headerSubtitle": "Banshees",
         "subheaderTitle": "Union Lance Element",
-        "subheaderSubtitle": "Bravo-Bravo-Two-Four",
+        "subheaderSubtitle": "Bravo-Sierra-One-Three",
       },
       "options":{
         "eventsMarkdownPerMission": true
