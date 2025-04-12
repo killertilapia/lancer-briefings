@@ -89,14 +89,19 @@ export default {
 
   data() {
     return {
-      "mission_slug": "002",
-      "current_md": "002",
-      "events": "002",
+      "mission_slug": "003",
+      "current_md": "003",
+      "events": "003",
       "missions": [      
+        {
+          "slug": "003",
+          "name": "Blood, Money and Glory",
+          "status": "start"
+        },
         {
           "slug": "002",
           "name": "Miraby Station",
-          "status": "start"
+          "status": "partial-success"
         },        
         {
           "slug": "001",
